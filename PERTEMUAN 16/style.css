@@ -1,0 +1,239 @@
+:root{
+    font-family: Arial, sans-serif;
+    color: #1b2940;
+    background-image: url(foto.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.container {
+    width: min(1100px, 94%);
+    margin: 0 auto;
+}
+.header {
+    background: #142b52;
+    color: white;
+    padding: 18px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+h1 {
+    margin: 30px 0 4px;
+    font-size: 28px;
+}
+
+.pengantar {
+    color: #637089;
+    margin-bottom: 20px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.panel {
+    background: rgb(247, 245, 245);
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 3px 14px #142b5212;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 21px;
+}
+
+.filter {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 12px;
+    margin-bottom: 18px;
+}
+
+.filter label{
+    font-weight: bold;
+    font-size: 13px;
+}
+
+input, select {
+    width: 100%;
+    border: 1px solid #cbd4e3;
+    border-radius: 8px;
+    padding: 10px;
+    font: inherit;
+}
+
+.produk-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.produk {
+    border: 1px solid #e0e6f0;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.produk h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.produk p {
+    color: #637089;
+    margin: 6px 0;
+}
+
+.produk .harga {
+    color: #183c7b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button {
+    background: #1d4ed8;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    padding: 10px 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+}
+
+button.sekunder {
+    background: #e8edf8;
+    color: #203a66;
+    margin-top: 8px;
+}
+
+.produk button,
+.ringkasan button {
+    width: 100%;
+}
+
+.item {
+    padding: 11px 0;
+    border-bottom: 1px solid #e5eaf2;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.item small {
+    display: block;
+    color: #637089;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.qty button {
+    padding: 3px 9px;
+}
+
+.ringkasan {
+    margin-top: 16px;
+}
+
+.ringkasan p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ringkasan label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.ringkasan .total {
+    padding-top: 12px;
+    border-top: 1px solid #ddd;
+    font-size: 19px;
+}
+
+.pesan {
+    padding: 11px 14px;
+    background: #e7f0ff;
+    border-radius: 9px;
+}
+
+.pesan .error {
+    background: #ffe6e6;
+    color: #a12222;
+}
+
+.pesan .ok {
+    background: #e1f8ed;
+    color: #176038;
+}
+
+footer {
+    padding: 30px 0;
+    color: #637089;
+    font-size: 13px;
+}
+
+@media(max-width: 760px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .produk-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header .container {
+        flex-direction: column;
+    }
+}
+
+/*tampilkan gambar produk */
+.gambar-produk {
+    width: 100%;
+    height: 160px;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+    background-color: #f8f9fc;
+}
+
+/*efek kartu ketika disentuh mouse */
+.produk {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.produk:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
